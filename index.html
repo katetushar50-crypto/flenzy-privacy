@@ -26,6 +26,13 @@
     padding: 16px 20px;
     margin: 24px 0;
   }
+  .note {
+    background: #FBF3E8;
+    border: 1px solid #EAD9B8;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 24px 0;
+  }
   footer {
     margin-top: 48px;
     font-size: 13px;
@@ -33,6 +40,7 @@
     border-top: 1px solid #E4DFD0;
     padding-top: 16px;
   }
+  a { color: #064E3B; }
 </style>
 </head>
 <body>
@@ -41,29 +49,39 @@
 <p class="updated">Last updated: July 2026</p>
 
 <div class="highlight">
-  <strong>In short:</strong> Flenzy stores all your data locally on your own device, encrypted. We do not collect, transmit, or have access to any of your information. There are no accounts, no servers, and no tracking.
+  <strong>In short:</strong> Your financial data (expenses, income, investments, notes) is stored only on your own device, encrypted, and is never collected or transmitted by us. Flenzy shows ads to keep the app free, and our ad partner (Google AdMob) collects limited advertising data as described below.
 </div>
 
-<h2>1. Data Collection</h2>
-<p>Flenzy does not collect any personal data. The app does not use analytics, advertising, or crash-reporting services of any kind. No data is ever transmitted from your device to us or to any third party.</p>
+<h2>1. Your Financial Data</h2>
+<p>Flenzy does not collect any of your personal financial data. All information you enter — including expenses, income, investments, and notes — is stored exclusively on your device using an encrypted local database (AES-256 encryption). This data never leaves your device unless you personally choose to export it. We do not have access to it, and it is never transmitted to us or sold to anyone.</p>
 
-<h2>2. Data Storage</h2>
-<p>All information you enter into Flenzy — including expenses, income, investments, and notes — is stored exclusively on your device using an encrypted local database (AES-256 encryption). This data never leaves your device unless you personally choose to export it.</p>
+<h2>2. Advertising (Google AdMob)</h2>
+<div class="note">
+  <strong>Flenzy is a free app and displays ads through Google AdMob to support development.</strong>
+</div>
+<p>To show ads, Google AdMob automatically collects the following on our behalf:</p>
+<ul>
+  <li>Your device's advertising identifier (Advertising ID / AAID)</li>
+  <li>Approximate location (derived from IP address)</li>
+  <li>App interaction and performance data, used for ad delivery and fraud prevention</li>
+</ul>
+<p>This data is collected and processed by Google under Google's own privacy policy, available at <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>. You can opt out of personalized advertising through your device's ad settings (for example, Android Settings &gt; Google &gt; Ads &gt; "Opt out of Ads Personalization").</p>
+<p>Ad data collected by Google AdMob is separate from, and never combined with, your financial entries stored locally on your device — we have no access to your financial data, and Google's ad system has no access to it either.</p>
 
 <h2>3. Accounts &amp; Authentication</h2>
 <p>Flenzy does not require you to create an account, sign in, or provide any personal identifying information to use the app.</p>
 
 <h2>4. Data Export &amp; Import</h2>
-<p>Flenzy allows you to manually export your data as a JSON backup file or a PDF report. This is entirely optional and under your control — you choose where this file is saved or shared (for example, via email, cloud storage, or messaging apps of your choosing). We have no access to these files once they leave the app.</p>
+<p>Flenzy allows you to manually export your financial data as a JSON backup file or a PDF report. This is entirely optional and under your control — you choose where this file is saved or shared. We have no access to these files once they leave the app.</p>
 
 <h2>5. Permissions</h2>
-<p>Flenzy requests only the minimal device permissions necessary to save and share backup files that you initiate. The app does not request access to your contacts, camera, microphone, location, SMS, or call logs.</p>
+<p>Flenzy requests only the minimal device permissions necessary to save and share backup files, and to serve ads via Google AdMob (internet access). The app does not request access to your contacts, camera, microphone, precise location, SMS, or call logs.</p>
 
 <h2>6. Currency Converter</h2>
 <p>The built-in currency converter uses a static, bundled exchange rate table for offline reference only. It does not connect to the internet or any external service.</p>
 
 <h2>7. Children's Privacy</h2>
-<p>Flenzy does not knowingly collect any information from anyone, including children, as it does not collect information from any user at all.</p>
+<p>Flenzy is not directed at children under 13. We do not knowingly collect financial data from anyone, and ad personalization follows Google AdMob's own policies regarding child-directed treatment where applicable.</p>
 
 <h2>8. Changes to This Policy</h2>
 <p>If this policy is updated in the future, the revised version will be posted on this page with an updated date at the top.</p>
@@ -72,7 +90,7 @@
 <p>If you have any questions about this privacy policy, you can reach out to us at: <strong>tklifestudio@gmail.com</strong></p>
 
 <footer>
-  Flenzy — 100% offline personal finance tracker.
+  Flenzy — a personal finance tracker with local, encrypted, on-device storage.
 </footer>
 
 </body>
